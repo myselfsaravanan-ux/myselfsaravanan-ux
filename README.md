@@ -34,51 +34,54 @@ My long-term interests include semiconductor manufacturing, photonics, advanced 
 ---
 
 ## 📌 Featured Projects
-# 🏭 Industrial Manufacturing
 
-│
-├── 🔧 [M1TR Milling Machine Restoration](https://github.com/myselfsaravanan-ux/m1tr-milling-machine-restoration)
-├── ⚡ [Industrial Aluminium Anodization](https://github.com/myselfsaravanan-ux/industrial-anodization)
-├── 🌪️ [Abrasive Blasting Process](https://github.com/myselfsaravanan-ux/abrasive-blasting-process)
-├── 🏗️ [Abrasive Blasting Chamber Design & Fabrication](https://github.com/myselfsaravanan-ux/abrasive-blasting-chamber-design)
-├── 🛠️ [Industrial 5-Foot Lathe Operation & Fabrication](https://github.com/myselfsaravanan-ux/industrial-lathe-operation-fabrication)
-├── 🔩 [Table Lathe Restoration](https://github.com/myselfsaravanan-ux/table-lathe-restoration)
-├── 💻 [CAD Design & 3D Printing](https://github.com/myselfsaravanan-ux/cad-and-3d-printing)
-└── 🏆 [Multi-Machine Aluminium Component Fabrication](https://github.com/myselfsaravanan-ux/multi-machine-aluminium-component-fabrication)
+<details>
+<summary><b>🏭 Industrial Manufacturing</b></summary>
 
----
+<br>
 
-# 🔬 Research & Development
+* 🔧 [M1TR Milling Machine Restoration](https://github.com/myselfsaravanan-ux/m1tr-milling-machine-restoration)
+* ⚡ [Industrial Aluminium Anodization](https://github.com/myselfsaravanan-ux/industrial-anodization)
+* 🌪️ [Abrasive Blasting Process](https://github.com/myselfsaravanan-ux/abrasive-blasting-process)
+* 🏗️ [Abrasive Blasting Chamber Design & Fabrication](https://github.com/myselfsaravanan-ux/abrasive-blasting-chamber-design)
+* 🛠️ [Industrial 5-Foot Lathe Operation & Fabrication](https://github.com/myselfsaravanan-ux/industrial-lathe-operation-fabrication)
+* 🔩 [Table Lathe Restoration](https://github.com/myselfsaravanan-ux/table-lathe-restoration)
+* 💻 [CAD Design & 3D Printing](https://github.com/myselfsaravanan-ux/cad-and-3d-printing)
+* 🏆 [Multi-Machine Aluminium Component Fabrication](https://github.com/myselfsaravanan-ux/multi-machine-aluminium-component-fabrication)
 
-│
-├── 💧 [E-Light Water Purification System](https://github.com/myselfsaravanan-ux/e-light-water-purification-system)
-├── ⚙️ Embedded Automation & Control Systems *(Coming Soon)*
-├── ⚡ Plasma Water Treatment *(Coming Soon)*
-├── 🧪 Electrocoagulation Technology *(Coming Soon)*
-├── 💡 UV-C Sterilization System *(Coming Soon)*
-├── 🤖 Arduino-Based Automation *(Coming Soon)*
-├── 📡 Sensor Integration & Monitoring *(Coming Soon)*
-└── 📊 Water Quality Characterization *(Coming Soon)*
+</details>
 
----
+<details>
+<summary><b>🔬 Research & Development</b></summary>
 
-# 🎓 Academic Projects
+<br>
 
-│
-├── 📚 [M.Sc. Research Project](https://github.com/myselfsaravanan-ux/msc-research-project)
-├── 🧪 [Physics Laboratory Experiments](https://github.com/myselfsaravanan-ux/physics-laboratory-experiments)
-├── 📄 [Research Publications](https://github.com/myselfsaravanan-ux/research-publications)
-├── 📊 Research Posters & Presentations *(Coming Soon)*
-├── 🔬 Seminar & Technical Reports *(Coming Soon)*
-└── 📝 Future Thesis Documentation *(Coming Soon)*
+* 💧 [E-Light Water Purification System](https://github.com/myselfsaravanan-ux/e-light-water-purification-system)
 
----
+</details>
 
-# 💼 Professional Portfolio
+<details>
+<summary><b>🎓 Academic Projects</b></summary>
 
-│
-├── 🌐 [Personal Portfolio Website](https://github.com/myselfsaravanan-ux/portfolio-website)
-├── 📄 [Resume & Curriculum Vitae](https://github.com/myselfsaravanan-ux/resume-and-cv)
+<br>
+
+* 📚 [M.Sc. Research Project](https://github.com/myselfsaravanan-ux/msc-research-project)
+* 🧪 [Physics Laboratory Experiments](https://github.com/myselfsaravanan-ux/physics-laboratory-experiments)
+* 📄 [Research Publications](https://github.com/myselfsaravanan-ux/research-publications)
+
+</details>
+
+<details>
+<summary><b>💼 Professional Portfolio</b></summary>
+
+<br>
+
+* 🌐 [Personal Portfolio Website](https://github.com/myselfsaravanan-ux/portfolio-website)
+* 📄 [Resume & Curriculum Vitae](https://github.com/myselfsaravanan-ux/resume-and-cv)
+* 💼 LinkedIn Profile *(Add your LinkedIn URL here)*
+
+</details>
+
 ---
   
 ## 🌱 Currently Learning
