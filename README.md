@@ -35,21 +35,47 @@ My long-term interests include semiconductor manufacturing, photonics, advanced 
 
 ## 📌 Featured Projects
 
-# 🏭 Industrial Manufacturing
+🏭 Industrial Manufacturing
+│
+├── 🔧 M1TR Milling Machine Restoration
+├── ⚡ Industrial Aluminium Anodization
+├── 🌪️ Abrasive Blasting Process
+├── 🏗️ Abrasive Blasting Chamber Design
+├── 🛠️ Industrial 5-Foot Lathe Operation
+├── 🔩 Table Lathe Restoration
+├── 💻 CAD & 3D Printing
+└── 🏆 Multi-Machine Aluminium Component Fabrication
 
-text...
+🔬 Research & Development
+│
+├── 💧 E-Light Water Purification System ├
+── ⚙️ Embedded Automation & Control Systems ├
+── ⚡ Plasma Water Treatment ├
+── 🧪 Electrocoagulation Technology ├
+── 💡 UV-C Sterilization System ├
+── 🤖 Arduino-Based Automation ├
+── 📡 Sensor Integration & Monitoring 
+└── 📊 Water Quality Characterization 
 
-# 🔬 Research
+🎓 Academic Projects │
+├
+── 📚 M.Sc. Research Project 
+├── 🧪 Physics Laboratory Experiments 
+├── 📄 Research Publications ├
+── 📊 Research Posters & Presentations 
+├── 🔬 Seminar & Technical Reports 
+└── 📝 Future Thesis Documentation
 
-text...
-
-# 🎓 Academic
-
-text...
-
-# 💼 Portfolio
-
-text...
+💼 Professional Portfolio
+│
+├── 🌐 Personal Portfolio Website
+├── 📄 Resume & Curriculum Vitae
+├── 💼 LinkedIn Profile 
+├── 🏅 Certifications 
+├── 📂 Engineering Portfolio 
+├── 📸 Project Gallery 
+├── 🏆 Achievements & Awards
+└── 📬 Contact Information
 
 ---
   
