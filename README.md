@@ -60,3 +60,10 @@ I enjoy restoring machines, fabricating components, learning new technologies, a
 * Portfolio Website *(Coming Soon)*
 
 Thanks for visiting my profile!
+---
+
+## 📊 GitHub Stats
+
+![Saravanan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=myselfsaravanan-ux\&show_icons=true\&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=myselfsaravanan-ux\&layout=compact\&theme=tokyonight)
