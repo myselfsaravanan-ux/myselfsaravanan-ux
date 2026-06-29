@@ -35,6 +35,7 @@ My long-term interests include semiconductor manufacturing, photonics, advanced 
 
 ## 📌 Featured Projects
 
+```text
 🏭 Industrial Manufacturing
 │
 ├── 🔧 M1TR Milling Machine Restoration
@@ -46,36 +47,40 @@ My long-term interests include semiconductor manufacturing, photonics, advanced 
 ├── 💻 CAD & 3D Printing
 └── 🏆 Multi-Machine Aluminium Component Fabrication
 
+
 🔬 Research & Development
 │
-├── 💧 E-Light Water Purification System ├
-── ⚙️ Embedded Automation & Control Systems ├
-── ⚡ Plasma Water Treatment ├
-── 🧪 Electrocoagulation Technology ├
-── 💡 UV-C Sterilization System ├
-── 🤖 Arduino-Based Automation ├
-── 📡 Sensor Integration & Monitoring 
-└── 📊 Water Quality Characterization 
+├── 💧 E-Light Water Purification System
+├── ⚙️ Embedded Automation & Control Systems
+├── ⚡ Plasma Water Treatment
+├── 🧪 Electrocoagulation Technology
+├── 💡 UV-C Sterilization System
+├── 🤖 Arduino-Based Automation
+├── 📡 Sensor Integration & Monitoring
+└── 📊 Water Quality Characterization
 
-🎓 Academic Projects │
-├
-── 📚 M.Sc. Research Project 
-├── 🧪 Physics Laboratory Experiments 
-├── 📄 Research Publications ├
-── 📊 Research Posters & Presentations 
-├── 🔬 Seminar & Technical Reports 
+
+🎓 Academic Projects
+│
+├── 📚 M.Sc. Research Project
+├── 🧪 Physics Laboratory Experiments
+├── 📄 Research Publications
+├── 📊 Research Posters & Presentations
+├── 🔬 Seminar & Technical Reports
 └── 📝 Future Thesis Documentation
+
 
 💼 Professional Portfolio
 │
 ├── 🌐 Personal Portfolio Website
 ├── 📄 Resume & Curriculum Vitae
-├── 💼 LinkedIn Profile 
-├── 🏅 Certifications 
-├── 📂 Engineering Portfolio 
-├── 📸 Project Gallery 
+├── 💼 LinkedIn Profile
+├── 🏅 Certifications
+├── 📂 Engineering Portfolio
+├── 📸 Project Gallery
 ├── 🏆 Achievements & Awards
 └── 📬 Contact Information
+```
 
 ---
   
