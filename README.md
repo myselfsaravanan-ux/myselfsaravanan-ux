@@ -67,3 +67,9 @@ Thanks for visiting my profile!
 ![Saravanan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=myselfsaravanan-ux\&show_icons=true\&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=myselfsaravanan-ux\&layout=compact\&theme=tokyonight)
+![Physics](https://img.shields.io/badge/Physics-Scientific-blue)
+![Research](https://img.shields.io/badge/Research-R%26D-success)
+![CAD](https://img.shields.io/badge/CAD-Design-orange)
+![3D Printing](https://img.shields.io/badge/3D%20Printing-Maker-red)
+![Git](https://img.shields.io/badge/Git-Version%20Control-black)
+![GitHub](https://img.shields.io/badge/GitHub-Open%20Source-181717?logo=github)
