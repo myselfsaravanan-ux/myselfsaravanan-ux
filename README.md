@@ -35,24 +35,21 @@ My long-term interests include semiconductor manufacturing, photonics, advanced 
 
 ## 📌 Featured Projects
 
-*E-Light Water Purification System (IIITDM)
-- Industrial Anodization
-- Abrasive Blasting
-- Blasting Chamber Design
-- M1TR Milling Machine Restoration
-- Industrial Lathe Operation
-- Table Lathe Restoration
-- Multi-Machine Aluminium Component Fabrication 
+# 🏭 Industrial Manufacturing
 
----
+text...
 
-## 🔬 Current Research
+# 🔬 Research
 
-- Automated Non-RO Water Purification
-- Plasma-Based Water Treatment
-- Electrocoagulation Systems
-- Embedded Automation using Arduino
-- UV-C Sterilization
+text...
+
+# 🎓 Academic
+
+text...
+
+# 💼 Portfolio
+
+text...
 
 ---
   
