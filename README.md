@@ -8,14 +8,15 @@
 
 🇮🇳 **NCC CSUO** | NCC B & C Certificate Holder
 
+Physics • Manufacturing • Embedded Systems • Research • Automation
+
 ---
 
 ## 🚀 About Me
 
-I'm passionate about transforming scientific knowledge into practical engineering solutions. My interests span semiconductor technology, precision manufacturing, photonics, CAD design, and industrial R&D.
+I am an M.Sc. Physics student passionate about bridging scientific research and engineering practice. My experience spans precision manufacturing, machine restoration, embedded systems, automation, CAD design, and applied research in advanced water purification technologies.
 
-I enjoy restoring machines, fabricating components, learning new technologies, and building projects that bridge physics with real-world engineering.
-
+My long-term interests include semiconductor manufacturing, photonics, advanced materials, embedded systems, and industrial research & development.
 ---
 
 ## 🛠️ Skills & Technologies
@@ -34,16 +35,27 @@ I enjoy restoring machines, fabricating components, learning new technologies, a
 
 ## 📌 Featured Projects
 
-* Industrial Anodization
-* Abrasive Blasting System
-* Blasting Chamber Design
-* M1TR Milling Machine Restoration
-* Table Lathe Restoration
-* Aluminium Component Fabrication
-* 3D Printing & CAD Training
+*E-Light Water Purification System (IIITDM)
+- Industrial Anodization
+- Abrasive Blasting
+- Blasting Chamber Design
+- M1TR Milling Machine Restoration
+- Industrial Lathe Operation
+- Table Lathe Restoration
+- Multi-Machine Aluminium Component Fabrication 
 
 ---
 
+## 🔬 Current Research
+
+- Automated Non-RO Water Purification
+- Plasma-Based Water Treatment
+- Electrocoagulation Systems
+- Embedded Automation using Arduino
+- UV-C Sterilization
+
+---
+  
 ## 🌱 Currently Learning
 
 * Semiconductor Manufacturing
