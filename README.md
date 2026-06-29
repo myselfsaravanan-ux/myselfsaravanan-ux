@@ -34,54 +34,51 @@ My long-term interests include semiconductor manufacturing, photonics, advanced 
 ---
 
 ## 📌 Featured Projects
+# 🏭 Industrial Manufacturing
 
-```text
-🏭 Industrial Manufacturing
 │
-├── 🔧 M1TR Milling Machine Restoration
-├── ⚡ Industrial Aluminium Anodization
-├── 🌪️ Abrasive Blasting Process
-├── 🏗️ Abrasive Blasting Chamber Design
-├── 🛠️ Industrial 5-Foot Lathe Operation
-├── 🔩 Table Lathe Restoration
-├── 💻 CAD & 3D Printing
-└── 🏆 Multi-Machine Aluminium Component Fabrication
+├── 🔧 [M1TR Milling Machine Restoration](https://github.com/myselfsaravanan-ux/m1tr-milling-machine-restoration)
+├── ⚡ [Industrial Aluminium Anodization](https://github.com/myselfsaravanan-ux/industrial-anodization)
+├── 🌪️ [Abrasive Blasting Process](https://github.com/myselfsaravanan-ux/abrasive-blasting-process)
+├── 🏗️ [Abrasive Blasting Chamber Design & Fabrication](https://github.com/myselfsaravanan-ux/abrasive-blasting-chamber-design)
+├── 🛠️ [Industrial 5-Foot Lathe Operation & Fabrication](https://github.com/myselfsaravanan-ux/industrial-lathe-operation-fabrication)
+├── 🔩 [Table Lathe Restoration](https://github.com/myselfsaravanan-ux/table-lathe-restoration)
+├── 💻 [CAD Design & 3D Printing](https://github.com/myselfsaravanan-ux/cad-and-3d-printing)
+└── 🏆 [Multi-Machine Aluminium Component Fabrication](https://github.com/myselfsaravanan-ux/multi-machine-aluminium-component-fabrication)
 
+---
 
-🔬 Research & Development
+# 🔬 Research & Development
+
 │
-├── 💧 E-Light Water Purification System
-├── ⚙️ Embedded Automation & Control Systems
-├── ⚡ Plasma Water Treatment
-├── 🧪 Electrocoagulation Technology
-├── 💡 UV-C Sterilization System
-├── 🤖 Arduino-Based Automation
-├── 📡 Sensor Integration & Monitoring
-└── 📊 Water Quality Characterization
+├── 💧 [E-Light Water Purification System](https://github.com/myselfsaravanan-ux/e-light-water-purification-system)
+├── ⚙️ Embedded Automation & Control Systems *(Coming Soon)*
+├── ⚡ Plasma Water Treatment *(Coming Soon)*
+├── 🧪 Electrocoagulation Technology *(Coming Soon)*
+├── 💡 UV-C Sterilization System *(Coming Soon)*
+├── 🤖 Arduino-Based Automation *(Coming Soon)*
+├── 📡 Sensor Integration & Monitoring *(Coming Soon)*
+└── 📊 Water Quality Characterization *(Coming Soon)*
 
+---
 
-🎓 Academic Projects
+# 🎓 Academic Projects
+
 │
-├── 📚 M.Sc. Research Project
-├── 🧪 Physics Laboratory Experiments
-├── 📄 Research Publications
-├── 📊 Research Posters & Presentations
-├── 🔬 Seminar & Technical Reports
-└── 📝 Future Thesis Documentation
+├── 📚 [M.Sc. Research Project](https://github.com/myselfsaravanan-ux/msc-research-project)
+├── 🧪 [Physics Laboratory Experiments](https://github.com/myselfsaravanan-ux/physics-laboratory-experiments)
+├── 📄 [Research Publications](https://github.com/myselfsaravanan-ux/research-publications)
+├── 📊 Research Posters & Presentations *(Coming Soon)*
+├── 🔬 Seminar & Technical Reports *(Coming Soon)*
+└── 📝 Future Thesis Documentation *(Coming Soon)*
 
+---
 
-💼 Professional Portfolio
+# 💼 Professional Portfolio
+
 │
-├── 🌐 Personal Portfolio Website
-├── 📄 Resume & Curriculum Vitae
-├── 💼 LinkedIn Profile
-├── 🏅 Certifications
-├── 📂 Engineering Portfolio
-├── 📸 Project Gallery
-├── 🏆 Achievements & Awards
-└── 📬 Contact Information
-```
-
+├── 🌐 [Personal Portfolio Website](https://github.com/myselfsaravanan-ux/portfolio-website)
+├── 📄 [Resume & Curriculum Vitae](https://github.com/myselfsaravanan-ux/resume-and-cv)
 ---
   
 ## 🌱 Currently Learning
