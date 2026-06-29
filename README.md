@@ -1,16 +1,62 @@
-## Hi there 👋
+# Hi there 👋, I'm Saravanan S
 
-<!--
-**myselfsaravanan-ux/myselfsaravanan-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **M.Sc. Physics** student at Pachaiyappa's College, Chennai
 
-Here are some ideas to get you started:
+🏆 **Department Topper** (B.Sc. Physics)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔬 **R&D Intern** at VLOG Innovations / EngineeringMonk
+
+🇮🇳 **NCC CSUO** | NCC B & C Certificate Holder
+
+---
+
+## 🚀 About Me
+
+I'm passionate about transforming scientific knowledge into practical engineering solutions. My interests span semiconductor technology, precision manufacturing, photonics, CAD design, and industrial R&D.
+
+I enjoy restoring machines, fabricating components, learning new technologies, and building projects that bridge physics with real-world engineering.
+
+---
+
+## 🛠️ Skills & Technologies
+
+* Physics
+* Precision Manufacturing
+* CAD Design
+* 3D Printing
+* Milling Machine Operation
+* Lathe Operation
+* Industrial Fabrication
+* Research & Development
+* Git & GitHub
+
+---
+
+## 📌 Featured Projects
+
+* Industrial Anodization
+* Abrasive Blasting System
+* Blasting Chamber Design
+* M1TR Milling Machine Restoration
+* Table Lathe Restoration
+* Aluminium Component Fabrication
+* 3D Printing & CAD Training
+
+---
+
+## 🌱 Currently Learning
+
+* Semiconductor Manufacturing
+* Photonics
+* Materials Science
+* Advanced Manufacturing
+* Scientific Research
+
+---
+
+## 📫 Connect With Me
+
+* LinkedIn *(Coming Soon)*
+* Portfolio Website *(Coming Soon)*
+
+Thanks for visiting my profile!
